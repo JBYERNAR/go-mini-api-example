@@ -1,0 +1,1 @@
+Application infrastructure such as: DB, storage, logger, cache
