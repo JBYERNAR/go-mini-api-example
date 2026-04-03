@@ -1,1 +1,1 @@
-Application infrastructure such as: DB, storage, logger, cache
+Application infrastructure such as: DB, storage, logger, cache, clients (http, grpc)
